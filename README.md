@@ -4,6 +4,16 @@ El Pollo Loco is a browser-based 2D jump-and-run game built with vanilla JavaScr
 
 ![El Pollo Loco start screen](img/9_intro_outro_screens/start/startscreen_1.png)
 
+## Inside the game
+
+The [World class](classes/world.class.js) connects the player, level, keyboard input and canvas. It tracks the camera, active projectiles and status bars, and checks collisions and collectibles during play.
+
+To follow a single action through the code, start with a bottle throw:
+
+1. [Keyboard state](classes/keyboard.class.js) represents the player's input.
+2. [World](classes/world.class.js) tracks thrown bottles and checks what they hit.
+3. [ThrowableObject](classes/throwable-object.class.js) handles the bottle's movement and animation.
+
 ## Features
 
 - Character movement, jumping, idle, sleeping, hurt, and death animations
