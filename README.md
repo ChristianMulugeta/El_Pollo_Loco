@@ -2,7 +2,7 @@
 
 El Pollo Loco is a browser-based 2D jump-and-run game built with vanilla JavaScript and the HTML5 Canvas API. Guide Pepe through the desert, collect coins and salsa bottles, defeat chickens, and face the final boss.
 
-![El Pollo Loco start screen](img/9_intro_outro_screens/start/startscreen_1.png)
+![Pepe facing the final boss in the desert](docs/screenshots/boss.webp)
 
 ## Inside the game
 
